@@ -2,7 +2,7 @@ import tajUrl from '../assets/tajmahal.png'
 
 export function Hero() {
   return (
-    <div className="hero">
+    <div className="hero" style={{ backgroundImage: `url(${tajUrl})` }}>
       <div className="nav">
         <div className="brand">IIT AI Solutions</div>
         <nav>
@@ -30,7 +30,6 @@ export function Hero() {
           <a className="secondary" href="#contact">Contact Us</a>
         </div>
       </div>
-      <img className="taj" src={tajUrl} alt="Taj Mahal" />
       <div className="stats">
         <div><strong>36</strong> people</div>
         <div><strong>5+</strong> examples</div>
