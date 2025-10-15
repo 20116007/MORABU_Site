@@ -1,3 +1,6 @@
+import consultingImg from '../assets/Corporate AI Consulting.png'
+import trainingImg from '../assets/AI Training Services.png'
+
 export function AISolutions() {
   return (
     <section className="ai-solutions">
@@ -19,29 +22,15 @@ export function AISolutions() {
             </div>
             <div className="card-content">
               <ul>
-                <li>DX challenge organization & visualization</li>
-                <li>AI tool implementation support</li>
-                <li>Prototype development & verification proposals</li>
+                <li>DX challenge organization & visualization, AI tool implementation support, prototype development & verification proposals</li>
                 <li>Organizing and visualizing DX issues</li>
                 <li>AI tool implementation support</li>
                 <li>Prototype development and demonstration proposal</li>
               </ul>
               <button className="learn-more">Learn More</button>
             </div>
-            <div className="card-image">
-              <div className="placeholder-image">
-                <div className="meeting-room">
-                  <div className="screen">
-                    <div className="ai-logo">AI</div>
-                    <div className="network"></div>
-                  </div>
-                  <div className="people">
-                    <div className="person"></div>
-                    <div className="person"></div>
-                    <div className="person"></div>
-                  </div>
-                </div>
-              </div>
+            <div className="card-image img">
+              <img src={consultingImg} alt="Corporate AI Consulting" />
             </div>
           </div>
 
@@ -66,20 +55,8 @@ export function AISolutions() {
               </ul>
               <button className="learn-more">Learn More</button>
             </div>
-            <div className="card-image">
-              <div className="placeholder-image">
-                <div className="meeting-room">
-                  <div className="screen">
-                    <div className="ai-logo">AI</div>
-                    <div className="network"></div>
-                  </div>
-                  <div className="people">
-                    <div className="person"></div>
-                    <div className="person"></div>
-                    <div className="person"></div>
-                  </div>
-                </div>
-              </div>
+            <div className="card-image img">
+              <img src={trainingImg} alt="AI Training Services" />
             </div>
           </div>
         </div>

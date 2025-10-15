@@ -25,10 +25,6 @@ export function Hero() {
           Talented graduates from the world's top Indian Institute of Technology (IIT)
           support corporate DX with cutting‑edge AI technology.
         </p>
-        <div className="cta">
-          <a className="primary" href="#services" onClick={(e) => { e.preventDefault(); document.querySelector('.ai-solutions')?.scrollIntoView({ behavior: 'smooth' }); }}>View Services</a>
-          <a className="secondary" href="#contact" onClick={(e) => { e.preventDefault(); document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' }); }}>Contact Us</a>
-        </div>
       </div>
       <div className="stats">
         <div><strong>36</strong> people</div>
