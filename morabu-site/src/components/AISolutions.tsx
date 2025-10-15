@@ -86,7 +86,7 @@ export function AISolutions() {
 
         <div className="cta-box">
           <p>Why not accelerate your company's use of AI with the technical capabilities of our IIT personnel? Please feel free to contact us first and we will propose the best solution for your problem.</p>
-          <button className="consultation-btn">Inquire for a free consultation</button>
+          <button className="consultation-btn" onClick={() => document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' })}>Inquire for a free consultation</button>
         </div>
       </div>
     </section>

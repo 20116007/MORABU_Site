@@ -65,7 +65,7 @@ export function Footer() {
           <div className="copyright">
             © 2024 IIT AI Solutions. All rights reserved.
           </div>
-          <button className="scroll-top">
+          <button className="scroll-top" onClick={() => document.querySelector('.hero')?.scrollIntoView({ behavior: 'smooth' })}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
               <path d="M7 14L12 9L17 14" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>

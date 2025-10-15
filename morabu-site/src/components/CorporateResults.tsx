@@ -71,7 +71,7 @@ export function CorporateResults() {
 
         <div className="cta-box gradient">
           <p>IIT talent will accelerate the growth of your company. Why not gain a competitive advantage with the world's most advanced technology and innovative ideas?</p>
-          <button className="consultation-btn white">Consultation</button>
+          <button className="consultation-btn white" onClick={() => document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' })}>Consultation</button>
         </div>
       </div>
     </section>

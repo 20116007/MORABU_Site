@@ -100,7 +100,7 @@ export function AIUseCases() {
 
         <div className="cta-box">
           <p>Your business can achieve similar results. Why not leverage the technical capabilities of our IIT personnel?</p>
-          <button className="consultation-btn">Contact Us</button>
+          <button className="consultation-btn" onClick={() => document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' })}>Contact Us</button>
         </div>
       </div>
     </section>

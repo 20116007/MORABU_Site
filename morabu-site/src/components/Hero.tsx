@@ -1,4 +1,4 @@
-import tajUrl from '../assets/tajmahal.png'
+import tajUrl from '../assets/Back_Image.png'
 
 export function Hero() {
   return (
@@ -6,11 +6,11 @@ export function Hero() {
       <div className="nav">
         <div className="brand">IIT AI Solutions</div>
         <nav>
-          <a href="#">Home</a>
-          <a href="#services">Services</a>
-          <a href="#cases">Cases</a>
-          <a href="#about">About IIT Talent</a>
-          <a href="#contact">Contact</a>
+          <a href="#" onClick={(e) => { e.preventDefault(); document.querySelector('.hero')?.scrollIntoView({ behavior: 'smooth' }); }}>Home</a>
+          <a href="#services" onClick={(e) => { e.preventDefault(); document.querySelector('.ai-solutions')?.scrollIntoView({ behavior: 'smooth' }); }}>Services</a>
+          <a href="#cases" onClick={(e) => { e.preventDefault(); document.querySelector('.ai-use-cases')?.scrollIntoView({ behavior: 'smooth' }); }}>Cases</a>
+          <a href="#about" onClick={(e) => { e.preventDefault(); document.querySelector('.about-iit')?.scrollIntoView({ behavior: 'smooth' }); }}>About IIT Talent</a>
+          <a href="#contact" onClick={(e) => { e.preventDefault(); document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' }); }}>Contact</a>
           <button className="pill">Japanese</button>
         </nav>
       </div>
@@ -26,8 +26,8 @@ export function Hero() {
           support corporate DX with cutting‑edge AI technology.
         </p>
         <div className="cta">
-          <a className="primary" href="#services">View Services</a>
-          <a className="secondary" href="#contact">Contact Us</a>
+          <a className="primary" href="#services" onClick={(e) => { e.preventDefault(); document.querySelector('.ai-solutions')?.scrollIntoView({ behavior: 'smooth' }); }}>View Services</a>
+          <a className="secondary" href="#contact" onClick={(e) => { e.preventDefault(); document.querySelector('.inquiry')?.scrollIntoView({ behavior: 'smooth' }); }}>Contact Us</a>
         </div>
       </div>
       <div className="stats">
