@@ -3,7 +3,7 @@ export function CorporateResults() {
     <section className="corporate-results">
       <div className="container">
         <h2>Corporate Implementation Results</h2>
-        <p className="subtitle">36 IIT talents are actively working in major companies</p>
+        <p className="subtitle">31 IIT talents are actively working in major companies</p>
         
         <div className="results-grid">
           <div className="result-card">

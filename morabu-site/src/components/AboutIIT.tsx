@@ -63,7 +63,7 @@ export function AboutIIT() {
               </div>
               <div className="stats-overlay">
                 <div className="stat-box">
-                  <strong>36 people</strong>
+                  <strong>31 people</strong>
                   <span>working for IIT talent</span>
                 </div>
               </div>
